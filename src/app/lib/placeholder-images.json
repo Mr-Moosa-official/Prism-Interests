@@ -1,0 +1,59 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-main",
+      "description": "Abstract purple and amber waves",
+      "imageUrl": "https://picsum.photos/seed/prism1/1200/600",
+      "imageHint": "abstract purple"
+    },
+    {
+      "id": "course-pottery",
+      "description": "Pottery masterclass image",
+      "imageUrl": "https://picsum.photos/seed/pottery/800/600",
+      "imageHint": "pottery ceramics"
+    },
+    {
+      "id": "course-coding",
+      "description": "Advanced programming environment",
+      "imageUrl": "https://picsum.photos/seed/coding/800/600",
+      "imageHint": "coding programming"
+    },
+    {
+      "id": "course-astronomy",
+      "description": "Starlit night sky",
+      "imageUrl": "https://picsum.photos/seed/space/800/600",
+      "imageHint": "astronomy space"
+    },
+    {
+      "id": "user-1",
+      "description": "Student avatar 1",
+      "imageUrl": "https://picsum.photos/seed/user1/200/200",
+      "imageHint": "portrait person"
+    },
+    {
+      "id": "user-2",
+      "description": "Student avatar 2",
+      "imageUrl": "https://picsum.photos/seed/user2/200/200",
+      "imageHint": "portrait woman"
+    },
+    {
+      "id": "project-art",
+      "description": "Modern art project",
+      "imageUrl": "https://picsum.photos/seed/artproj/600/400",
+      "imageHint": "modern art"
+    },
+    {
+      "id": "project-garden",
+      "description": "Sustainable gardening project",
+      "imageUrl": "https://picsum.photos/seed/gardenproj/600/400",
+      "imageHint": "garden plants"
+    },
+    {
+      "id": "prof-1",
+      "description": "Professor portrait",
+      "imageUrl": "https://picsum.photos/seed/prof1/400/400",
+      "imageHint": "professor teacher"
+    }
+  ]
+}

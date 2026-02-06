@@ -1,4 +1,4 @@
-import data from './placeholder-images.json';
+import { PlaceHolderImages as AppPlaceholders } from '@/app/lib/placeholder-images';
 
 export type ImagePlaceholder = {
   id: string;
@@ -7,4 +7,4 @@ export type ImagePlaceholder = {
   imageHint: string;
 };
 
-export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;
+export const PlaceHolderImages = AppPlaceholders;
